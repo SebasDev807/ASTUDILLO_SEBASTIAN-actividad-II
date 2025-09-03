@@ -1,0 +1,26 @@
+@reference 'tailwindcss';
+
+.welcome-container {
+    @apply 
+    min-h-screen
+    flex 
+    justify-center
+    items-center
+    flex-col
+bg-sky-950 
+space-y-3;
+}
+
+.btn-secondary {
+    @apply 
+    bg-transparent
+    h-10 w-30 text-[16px]
+    text-sky-600
+    border-2 
+    font-medium
+    rounded-lg
+    cursor-pointer
+  hover:bg-sky-600
+   hover:text-sky-950
+    transition-colors;
+}
