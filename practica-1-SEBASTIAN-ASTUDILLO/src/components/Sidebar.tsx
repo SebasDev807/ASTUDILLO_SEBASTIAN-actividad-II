@@ -1,6 +1,6 @@
 import { useAuth } from "../hooks/useAuth";
 import { ActiveLink } from "./ActiveLink";
-import { Home, Image, Warehouse } from "lucide-react"; // importa los iconos que quieras de lucide-react
+import { Home, Image, Warehouse } from "lucide-react";
 import { LogoutButton } from "./LogoutButton";
 
 interface MenuItem {

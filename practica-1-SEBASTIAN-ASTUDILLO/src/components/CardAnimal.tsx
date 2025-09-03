@@ -14,8 +14,8 @@ export const CardAnimal = ({ animal }: Props) => {
     return (
         <div
             onClick={toggleInfo}
-            className="bg-white dark:bg-gray-800 shadow-md rounded-lg p-4 flex flex-col items-center text-center transition-transform hover:scale-105">
-            {/* Emoji */}
+            className="bg-white dark:bg-gray-800 shadow-md rounded-lg p-4 flex flex-col items-center text-center transition-transform hover:scale-105 cursor-pointer animate__animated animate__fadeIn">
+        
             <div className="text-6xl mb-4">
                 {animal.isPet ? "🐶" : "🐱"}
             </div>
